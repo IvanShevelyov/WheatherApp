@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./public/title.webp" type="image/webp" />
+    <title>WeatherApp</title>
+  </head>
+  <body class="body">
+    <div class="wraper">
+      <header class="header">
+        <a href="#" class="logo">
+          <img src="./public/logo.svg" alt="Лого" width="100%" height="100%" />
+        </a>
+        <div class="header__input">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Поиск по городу"
+            autocomplete="false"
+          />
+          <label for="searchInput">
+            <button class="icon search" id="searchIcon"></button>
+            <button class="icon clear" id="clearIcon"></button>
+          </label>
+        </div>
+      </header>
+      <main class="main">
+        <section class="main__weather">
+          <div class="main__forecast">
+            <div class="main__forecast-top">
+              <p class="main__forecast-city">Москва</p>
+              <p class="main__forecast-date">
+                <time datetime="2025-01-06">Суббота, 06 января</time>
+              </p>
+              <p class="main__forecast-time">
+                <time datetime="11:29">11:29</time>
+              </p>
+            </div>
+            <p class="main__forecast-temp">-7°</p>
+            <div class="main__forecast-bottom">
+              <div class="main__forecast-weather-cond">
+                <img
+                  src="./public/weather.svg"
+                  alt="Облачно"
+                  width="25px"
+                  height="25px"
+                />
+                <span>Облачно</span>
+              </div>
+              <p class="main__forecast-perceived-temp">Ощущается как -11°</p>
+            </div>
+          </div>
+          <div class="main__cards"></div>
+        </section>
+        <section class="main__widgets">
+          <div class="widgets-container">
+            <h2 class="widgets-container__heading">Прогноз:</h2>
+            <button
+              class="widgets-container__hourly-forecast"
+              id="widgetButton24"
+            >
+              <time datetime="">На 24 часа</time>
+            </button>
+            <button
+              class="widgets-container__weekly-forecast"
+              id="widgetButton5"
+            >
+              <time datetime="">На 5 дней</time>
+            </button>
+          </div>
+          <div class="weather-widgets">
+            <button class="weather-widgets__scrol-left" id="prev">
+              <img src="./public/widget-icons/Vector-left.svg" alt="Назад" />
+            </button>
+
+            <div class="weather-widgets__viewport" id="widgetsViewport">
+              <div class="weather-widget-group" id="widgetsGroup"></div>
+            </div>
+
+            <button class="weather-widgets__scrol-right" id="next">
+              <img src="./public/widget-icons/Vector-right.svg" alt="Вперед" />
+            </button>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <a href="https://preax.ru" target="_blank" class="footer__link">
+          Проект выполнен в рамках стажировки PREAX
+        </a>
+      </footer>
+    </div>
+    <script type="module" src="./js/script.js"></script>
+  </body>
+</html>
